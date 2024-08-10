@@ -7,6 +7,7 @@
 - 출처
   - nginx-vod-module : https://github.com/kaltura/nginx-vod-module
   - nginx-media-server : https://github.com/woonizzooni/nginx-media-server
+    - 참고 : https://woonizzooni.tistory.com/entry/Docker-NGINX-MEDIA-SERVER-%EB%A7%8C%EB%93%A4%EA%B8%B0
 
 - vod path mapping
 ```bash
