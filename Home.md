@@ -87,5 +87,5 @@ ffmpeg -f avfoundation -video_device_index 1 -audio_device_index 0 -i "default" 
 # client에서는 rtmp://localhost:1935/live/test 주소를 이용하여 player에서 play 가능
 ```
 
-- example
+- 예시 play 화면캡처
 https://github.com/user-attachments/assets/39a03a20-c6cb-458d-9e9b-dacdc68d0dbf
