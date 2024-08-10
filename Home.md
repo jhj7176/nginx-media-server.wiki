@@ -60,6 +60,8 @@ git checkout feature/vod-module
 cd docker
 
 sh start-docker.sh
+# docker폴더 내 경로에서 docker compose up -d로도 실행 가능. 
+
 # vod streaming : docker-compose.yaml, nginx.conf에서 vod 파일 루트 경로 매핑 필요.
 # vod streaming url : http://localhost:8080/hls/BigBuckBunny.mp4/index.m3u8
 # live streaming url : rtmp://localhost:1935/live/test
