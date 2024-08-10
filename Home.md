@@ -34,7 +34,12 @@ services:
 * Build the following:
 ```bash
 git clone https://github.com/jhj7176/nginx-media-server.git
-cd nginx-media-server/docker
+cd nginx-media-server
+
+git checkout feature/vod-module
+
+cd docker
+
 sh build-docker.sh
 # 인터넷 연결 필요. docker 설치 필요.
 # build-docker.sh에서 docker image repo를 변경필요. 
@@ -43,7 +48,12 @@ sh build-docker.sh
 * Run the following:
 ```bash
 git clone https://github.com/jhj7176/nginx-media-server.git
-cd nginx-media-server/docker
+cd nginx-media-server
+
+git checkout feature/vod-module
+
+cd docker
+
 sh start-docker.sh
 # vod streaming : docker-compose.yaml, nginx.conf에서 vod 파일 루트 경로 매핑 필요.
 # vod streaming url : http://localhost:8080/hls/BigBuckBunny.mp4/index.m3u8
