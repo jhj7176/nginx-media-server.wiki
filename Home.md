@@ -21,6 +21,9 @@
 # container 내부의 nginx.conf의 http server /hls설정에서 root media; 인 경우,
 # docker-compose.yaml volumes의 설정에 따라 매핑된 로컬경로 ../media를 향하게됨. 
 
+# port
+# 외부에서 접근하는 포트(client에서 접근할 port) : container 내부 포트 (nginx.conf에서 사용할 포트)
+
 services:
   nginx-media-server:
     image: hyeongjin0319/nginx-media-server:latest
@@ -78,6 +81,6 @@ ffmpeg -f avfoundation -video_device_index 1 -audio_device_index 0 -i "default" 
 -f flv rtmp://localhost:1935/live/test
 
 # -f flv는 FFmpeg가 rtmp://localhost:1935/live/test 주소로 비디오 스트림을 FLV 형식으로 전송
-# live는 nginx.conf에 rtmp { applicatin live } 설정. test는 입력소스에서 임의의 값으로 지정. 
+# 1935 port 및 live 주소는 nginx.conf에 rtmp listen 1935 { applicatin live} 설정에 따름. test는 입력소스에서 임의의 값으로 지정. 
 # client에서는 rtmp://localhost:1935/live/test 주소를 이용하여 player에서 play 가능
 ```
