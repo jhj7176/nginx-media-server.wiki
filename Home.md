@@ -11,7 +11,7 @@
 
 - vod path mapping
 ```bash
-## docker-compose.yml
+## nginx-media-server/docker/docker-compose.yaml
 
 ## volumes 에서 로컬 경로(절대경로or상대경로) : docker container 내부 경로(nginx.config의 vod server 설정의 root 경로)
 
