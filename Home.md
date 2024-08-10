@@ -36,7 +36,7 @@ services:
 git clone https://github.com/jhj7176/nginx-media-server.git
 cd nginx-media-server/docker
 sh build-docker.sh
-# 인터넷 연결 필요, mac 또는 리눅스 환경에서 실행할 것.
+# 인터넷 연결 필요. docker 설치 필요.
 # build-docker.sh에서 docker image repo를 변경필요. 
 ```
 
