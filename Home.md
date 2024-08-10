@@ -1,7 +1,7 @@
 ## nginx-media-server
 
 - 실행환경
-  - macos 또는 linux
+  - macos 또는 linux (window는 테스트 해보지 못함)
   - docker 설치 필요
 
 - 출처
