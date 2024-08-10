@@ -24,6 +24,7 @@
 # port
 # 외부에서 접근하는 포트(client에서 접근할 port) : container 내부 포트 (nginx.conf에서 사용할 포트)
 
+
 services:
   nginx-media-server:
     image: hyeongjin0319/nginx-media-server:latest
