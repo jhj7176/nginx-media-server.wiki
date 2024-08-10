@@ -49,3 +49,16 @@ sh start-docker.sh
 # vod streaming url : http://localhost:8080/hls/BigBuckBunny.mp4/index.m3u8
 # live streaming url : rtmp://localhost:1935/live/test
 ```
+
+* Test Publishing Stream
+```bash
+ffmpeg -f avfoundation -video_device_index 1 -audio_device_index 0 -i "default" \
+-c:v libx264 -vf "yadif" -r 24 -s 1280x720 -b:v 1200k \
+-minrate 1200k -maxrate 1200k -bufsize 1200k  -pix_fmt yuv420p \
+-profile:v baseline -x264-params keyint=48:keyint_min=24:scenecut=0:bframes=0 \
+-c:a libfdk_aac -b:a 128k -ar 44100 \
+-f flv rtmp://localhost:1935/live/test
+# -f flv는 FFmpeg가 rtmp://localhost:1935/live/test 주소로 비디오 스트림을 FLV 형식으로 전송
+# live는 nginx.conf에 rtmp { applicatin live } 설정. test는 입력소스에서 임의의 값으로 지정. 
+# client에서는 **rtmp://localhost:1935/live/test** 주소를 이용하여 player에서 play 가능
+```
