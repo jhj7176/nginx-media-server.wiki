@@ -16,7 +16,9 @@
 # volumes 에서 로컬 경로(절대경로or상대경로) : docker container 내부 경로(nginx.config의 vod server 설정의 root 경로)
 # ../media:/media
 # container가 실행되는 로컬경로 : container 내부 경로
-# http://localhost:8080/hls/BigBuckBunny.mp4/index.m3u8의 url play 시 container 내부의 nginx.conf의 http server /hls설정에서 root media; 인 경우, docker-compose.yaml volumes의 설정에 따라 매핑된 로컬경로 ../media를 향하게됨. 
+# http://localhost:8080/hls/BigBuckBunny.mp4/index.m3u8의 url play 시 
+# container 내부의 nginx.conf의 http server /hls설정에서 root media; 인 경우,
+# docker-compose.yaml volumes의 설정에 따라 매핑된 로컬경로 ../media를 향하게됨. 
 
 services:
   nginx-media-server:
